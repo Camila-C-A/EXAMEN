@@ -1,0 +1,39 @@
+body {
+    margin: 0;
+  }
+  .padre {
+    display: grid;
+    grid-template-rows: repeat(4, 1fr); /* 4 filas iguales */
+    height: 100vh; /* Ocupa toda la altura de la pantalla */
+  }
+  .hijo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5em;
+    color: white;
+  }
+  .hijo1 { background: #e20f0f; }
+  .hijo2 { 
+    background-image: url("../imagenes/monte.jpg");
+    background-size: cover;
+    width: 100%;
+    height: 50%
+    margin: 30px; }
+    
+      
+
+  .hijo3 { background: #96daeb;
+     font-size: 30px;
+    color: #fff;
+    text-shadow: 0 0 10px #043604;
+    text-align: center; 
+}
+  .hijo4 { background: #3d53b1; }
+  
+.hijo1 {
+    font-size: 30px;
+    color: #fff;
+    text-shadow: 0 0 10px #000;
+    text-align: center;
+  }
